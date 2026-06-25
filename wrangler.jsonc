@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "niche16",
+  "compatibility_date": "2026-06-25",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "niche_qualification_batch16_ads_full"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
